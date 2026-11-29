@@ -1,0 +1,5 @@
+{
+ "llama_tag": "b12464",
+ "image": "ghcr.io/ggml-org/llama.cpp:server-cuda-b12464",
+ "mac_tarball": "https://github.com/ggml-org/llama.cpp/releases/download/b12464/llama-b12464-bin-macos-arm64.tar.gz"
+}

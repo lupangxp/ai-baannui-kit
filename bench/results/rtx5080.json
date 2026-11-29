@@ -1,0 +1,129 @@
+{
+ "date": "2026-11-29",
+ "machine": "RTX 5080 16GB · Linux · llama.cpp b12464 (Docker image)",
+ "prompt": "อธิบายให้คนไม่เคยใช้ฟังว่า VRAM กับ RAM ต่างกันยังไง และทำไมการ์ดจอ 16GB ถึงรันโมเดล AI ได้จำกัด ตอบเป็นภาษาไทย 3 ย่อหน้า",
+ "max_tokens": 400,
+ "results": [
+  {
+   "model": "gemma4-12b",
+   "mem_before_mib": 382,
+   "runs": [
+    {
+     "elapsed_s": 2.29,
+     "tokens": 400,
+     "decode_tok_s": 182.1,
+     "draft": {
+      "draft_n": 456,
+      "draft_n_accepted": 246
+     }
+    },
+    {
+     "elapsed_s": 2.51,
+     "tokens": 400,
+     "decode_tok_s": 164.7,
+     "draft": {
+      "draft_n": 510,
+      "draft_n_accepted": 229
+     }
+    },
+    {
+     "elapsed_s": 2.59,
+     "tokens": 400,
+     "decode_tok_s": 159.6,
+     "draft": {
+      "draft_n": 522,
+      "draft_n_accepted": 223
+     }
+    }
+   ],
+   "load_s": 2.2,
+   "decode_tok_s_median": 164.7,
+   "mem_peak_mib": 8942,
+   "mem_used_by_model_mib": 8560
+  },
+  {
+   "model": "gemma4-26b-a4b",
+   "mem_before_mib": 382,
+   "runs": [
+    {
+     "elapsed_s": 2.37,
+     "tokens": 400,
+     "decode_tok_s": 180.8,
+     "draft": {}
+    },
+    {
+     "elapsed_s": 2.28,
+     "tokens": 400,
+     "decode_tok_s": 180.4,
+     "draft": {}
+    },
+    {
+     "elapsed_s": 2.28,
+     "tokens": 400,
+     "decode_tok_s": 181.2,
+     "draft": {}
+    }
+   ],
+   "load_s": 2.7,
+   "decode_tok_s_median": 180.8,
+   "mem_peak_mib": 15136,
+   "mem_used_by_model_mib": 14754
+  },
+  {
+   "model": "gemma4-e4b",
+   "mem_before_mib": 382,
+   "runs": [
+    {
+     "elapsed_s": 2.35,
+     "tokens": 400,
+     "decode_tok_s": 177.6,
+     "draft": {}
+    },
+    {
+     "elapsed_s": 2.31,
+     "tokens": 400,
+     "decode_tok_s": 176.2,
+     "draft": {}
+    },
+    {
+     "elapsed_s": 2.32,
+     "tokens": 400,
+     "decode_tok_s": 176.5,
+     "draft": {}
+    }
+   ],
+   "load_s": 1.6,
+   "decode_tok_s_median": 176.5,
+   "mem_peak_mib": 4470,
+   "mem_used_by_model_mib": 4088
+  },
+  {
+   "model": "qwen35-9b",
+   "mem_before_mib": 382,
+   "runs": [
+    {
+     "elapsed_s": 2.42,
+     "tokens": 349,
+     "decode_tok_s": 149.2,
+     "draft": {}
+    },
+    {
+     "elapsed_s": 2.28,
+     "tokens": 330,
+     "decode_tok_s": 149.0,
+     "draft": {}
+    },
+    {
+     "elapsed_s": 2.61,
+     "tokens": 381,
+     "decode_tok_s": 149.7,
+     "draft": {}
+    }
+   ],
+   "load_s": 1.6,
+   "decode_tok_s_median": 149.2,
+   "mem_peak_mib": 6748,
+   "mem_used_by_model_mib": 6366
+  }
+ ]
+}

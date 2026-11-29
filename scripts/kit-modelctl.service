@@ -1,0 +1,11 @@
+[Unit]
+Description=AI BaanNui Kit modelctl (starts local models on demand)
+
+[Service]
+WorkingDirectory=@KIT@
+Environment=KIT_CATALOG=@KIT@/config/catalog.json KIT_MODELS=@MODELS@
+ExecStart=@KIT@/.venv/bin/python -m uvicorn modelctl.app:app --host 127.0.0.1 --port @PORT@
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

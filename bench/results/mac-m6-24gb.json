@@ -1,0 +1,69 @@
+{
+ "date": "2026-11-29",
+ "machine": "Mac mini M6 24GB · macOS 27 · llama.cpp b12464 (Metal release)",
+ "prompt": "อธิบายให้คนไม่เคยใช้ฟังว่า VRAM กับ RAM ต่างกันยังไง และทำไมการ์ดจอ 16GB ถึงรันโมเดล AI ได้จำกัด ตอบเป็นภาษาไทย 3 ย่อหน้า",
+ "max_tokens": 400,
+ "note": "mem_peak_mib is llama-server RSS; Metal mmap'd weights are undercounted",
+ "results": [
+  {
+   "model": "gemma4-12b",
+   "runs": [
+    {
+     "elapsed_s": 13.11,
+     "tokens": 400,
+     "decode_tok_s": 31.8,
+     "draft": {
+      "draft_n": 493,
+      "draft_n_accepted": 234
+     }
+    },
+    {
+     "elapsed_s": 13.16,
+     "tokens": 400,
+     "decode_tok_s": 30.7,
+     "draft": {
+      "draft_n": 510,
+      "draft_n_accepted": 228
+     }
+    },
+    {
+     "elapsed_s": 13.26,
+     "tokens": 400,
+     "decode_tok_s": 30.4,
+     "draft": {
+      "draft_n": 512,
+      "draft_n_accepted": 227
+     }
+    }
+   ],
+   "load_s": 10.3,
+   "decode_tok_s_median": 30.7,
+   "mem_peak_mib": 8332,
+   "context": 16384
+  },
+  {
+   "model": "gemma4-26b-a4b",
+   "runs": [
+    {
+     "elapsed_s": 8.31,
+     "tokens": 400,
+     "decode_tok_s": 50.2
+    },
+    {
+     "elapsed_s": 7.97,
+     "tokens": 400,
+     "decode_tok_s": 50.6
+    },
+    {
+     "elapsed_s": 7.95,
+     "tokens": 400,
+     "decode_tok_s": 50.6
+    }
+   ],
+   "load_s": 8.7,
+   "decode_tok_s_median": 50.6,
+   "mem_peak_mib": 9122,
+   "context": 8192
+  }
+ ]
+}

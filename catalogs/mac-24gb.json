@@ -1,0 +1,105 @@
+{
+ "mem_gb": 24,
+ "platform": "mac",
+ "default": "gemma4-26b-a4b",
+ "measured": true,
+ "models": {
+  "gemma4-12b": {
+   "title": "Gemma 4 12B (เปิด MTP)",
+   "description": "Google Gemma 4 12B QAT Q4_0 + ตัวช่วยเดาคำ MTP (Janvitos) ตอบเร็วขึ้นราวเท่าตัว",
+   "license": "Apache-2.0",
+   "source_url": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf",
+   "api": "openai-chat",
+   "port": 8311,
+   "argv": [
+    "{llama}",
+    "-m",
+    "{models}/gemma-4-12b/gemma-4-12b-it-qat-q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8311",
+    "--jinja",
+    "-c",
+    "16384",
+    "-ngl",
+    "100",
+    "--flash-attn",
+    "on",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}",
+    "--spec-type",
+    "draft-mtp",
+    "--model-draft",
+    "{models}/gemma-4-12b/gemma-4-12B-it-qat-assistant-MTP-Q8_0.gguf",
+    "-ngld",
+    "99"
+   ],
+   "health_url": "http://127.0.0.1:8311/health",
+   "requires": [
+    "{models}/gemma-4-12b/gemma-4-12b-it-qat-q4_0.gguf",
+    "{models}/gemma-4-12b/gemma-4-12B-it-qat-assistant-MTP-Q8_0.gguf"
+   ],
+   "files": [
+    {
+     "url": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/main/gemma-4-12b-it-qat-q4_0.gguf",
+     "path": "{models}/gemma-4-12b/gemma-4-12b-it-qat-q4_0.gguf"
+    },
+    {
+     "url": "https://huggingface.co/Janvitos/gemma-4-12B-it-qat-assistant-MTP-Q8_0-GGUF/resolve/main/gemma-4-12B-it-qat-assistant-MTP-Q8_0.gguf",
+     "path": "{models}/gemma-4-12b/gemma-4-12B-it-qat-assistant-MTP-Q8_0.gguf"
+    }
+   ],
+   "start_timeout": 300,
+   "measured": {
+    "machine": "Mac mini M6 24GB",
+    "tok_s": 30.7,
+    "context": 16384,
+    "date": "2026-11-29"
+   }
+  },
+  "gemma4-26b-a4b": {
+   "title": "Gemma 4 26B-A4B",
+   "description": "Google Gemma 4 26B MoE (ใช้จริงครั้งละ 4B) QAT Q4_0 ฉลาดกว่า 12B แต่ต้องการหน่วยความจำมากกว่า",
+   "license": "Apache-2.0",
+   "source_url": "https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-gguf",
+   "api": "openai-chat",
+   "port": 8312,
+   "argv": [
+    "{llama}",
+    "-m",
+    "{models}/gemma-4-26b-a4b/gemma-4-26B_q4_0-it.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8312",
+    "--jinja",
+    "-c",
+    "16384",
+    "-ngl",
+    "100",
+    "--flash-attn",
+    "on",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}"
+   ],
+   "health_url": "http://127.0.0.1:8312/health",
+   "requires": [
+    "{models}/gemma-4-26b-a4b/gemma-4-26B_q4_0-it.gguf"
+   ],
+   "files": [
+    {
+     "url": "https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-gguf/resolve/main/gemma-4-26B_q4_0-it.gguf",
+     "path": "{models}/gemma-4-26b-a4b/gemma-4-26B_q4_0-it.gguf"
+    }
+   ],
+   "start_timeout": 300,
+   "measured": {
+    "machine": "Mac mini M6 24GB",
+    "tok_s": 50.6,
+    "context": 8192,
+    "date": "2026-11-29"
+   }
+  }
+ }
+}

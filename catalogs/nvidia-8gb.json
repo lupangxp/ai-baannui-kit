@@ -1,0 +1,94 @@
+{
+ "mem_gb": 8,
+ "platform": "linux-nvidia",
+ "default": "gemma4-e4b",
+ "measured": true,
+ "models": {
+  "gemma4-e4b": {
+   "title": "Gemma 4 E4B",
+   "description": "Google Gemma 4 E4B QAT Q4_0 ตัวเล็ก สำหรับการ์ด 8GB",
+   "license": "Apache-2.0",
+   "source_url": "https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-gguf",
+   "api": "openai-chat",
+   "port": 8301,
+   "argv": [
+    "{llama}",
+    "-m",
+    "{models}/gemma-4-e4b/gemma-4-E4B_q4_0-it.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8301",
+    "--jinja",
+    "-c",
+    "16384",
+    "-ngl",
+    "100",
+    "--flash-attn",
+    "on",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}"
+   ],
+   "health_url": "http://127.0.0.1:8301/health",
+   "requires": [
+    "{models}/gemma-4-e4b/gemma-4-E4B_q4_0-it.gguf"
+   ],
+   "files": [
+    {
+     "url": "https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-gguf/resolve/main/gemma-4-E4B_q4_0-it.gguf",
+     "path": "{models}/gemma-4-e4b/gemma-4-E4B_q4_0-it.gguf"
+    }
+   ],
+   "start_timeout": 300,
+   "measured": {
+    "machine": "RTX 5080 16GB",
+    "tok_s": 176.5,
+    "vram_gb": 4.0,
+    "date": "2026-11-29"
+   }
+  },
+  "qwen35-9b": {
+   "title": "Qwen3.5 9B",
+   "description": "Alibaba Qwen3.5 9B IQ4_XS (unsloth) สำหรับการ์ด 8GB",
+   "license": "Apache-2.0",
+   "source_url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF",
+   "api": "openai-chat",
+   "port": 8302,
+   "argv": [
+    "{llama}",
+    "-m",
+    "{models}/qwen3.5-9b/Qwen3.5-9B-IQ4_XS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8302",
+    "--jinja",
+    "-c",
+    "16384",
+    "-ngl",
+    "100",
+    "--flash-attn",
+    "on",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}"
+   ],
+   "health_url": "http://127.0.0.1:8302/health",
+   "requires": [
+    "{models}/qwen3.5-9b/Qwen3.5-9B-IQ4_XS.gguf"
+   ],
+   "files": [
+    {
+     "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/main/Qwen3.5-9B-IQ4_XS.gguf",
+     "path": "{models}/qwen3.5-9b/Qwen3.5-9B-IQ4_XS.gguf"
+    }
+   ],
+   "start_timeout": 300,
+   "measured": {
+    "machine": "RTX 5080 16GB",
+    "tok_s": 149.2,
+    "vram_gb": 6.2,
+    "date": "2026-11-29"
+   }
+  }
+ }
+}

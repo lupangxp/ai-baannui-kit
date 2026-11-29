@@ -1,0 +1,12 @@
+.superpowers/
+docs/superpowers/
+.venv/
+models/
+logs/
+bin/
+*.gguf
+config/catalog.json
+__pycache__/
+.pytest_cache/
+config/
+.scrub-private

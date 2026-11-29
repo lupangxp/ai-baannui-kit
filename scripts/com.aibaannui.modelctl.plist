@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+ <key>Label</key><string>com.aibaannui.modelctl</string>
+ <key>WorkingDirectory</key><string>@KIT@</string>
+ <key>ProgramArguments</key><array><string>@KIT@/.venv/bin/python</string><string>-m</string><string>uvicorn</string><string>modelctl.app:app</string><string>--host</string><string>127.0.0.1</string><string>--port</string><string>@PORT@</string></array>
+ <key>EnvironmentVariables</key><dict><key>KIT_CATALOG</key><string>@KIT@/config/catalog.json</string><key>KIT_MODELS</key><string>@MODELS@</string></dict>
+ <key>RunAtLoad</key><true/><key>KeepAlive</key><true/>
+ <key>StandardOutPath</key><string>@KIT@/logs/modelctl.log</string><key>StandardErrorPath</key><string>@KIT@/logs/modelctl.log</string>
+</dict></plist>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>แชต AI บ้านนุ้ย</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="win">
+  <div class="bar"><span class="dot y"></span><span class="dot r"></span><span class="title">AI_BaanNui.exe</span><span>_ □ x</span></div>
+  <header>
+    <h1>&gt; แชต AI ในเครื่องคุณ</h1>
+    <label>โมเดล <select id="model"></select></label>
+    <span id="speed"></span>
+  </header>
+  <main id="log" aria-live="polite"><p class="hint">พิมพ์ข้อความด้านล่าง ทุกอย่างรันบนเครื่องนี้ ไม่ส่งออกอินเทอร์เน็ต</p></main>
+  <form id="f">
+    <textarea id="q" rows="2" placeholder="ถามอะไรก็ได้…" aria-label="ข้อความ"></textarea>
+    <button id="send" type="submit">ส่ง</button>
+  </form>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

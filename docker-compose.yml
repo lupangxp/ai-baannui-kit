@@ -1,0 +1,12 @@
+# Chat page (Linux). modelctl and the model run on the host; host networking lets the page reach 127.0.0.1:8095.
+services:
+  text:
+    build: {context: ., dockerfile: text/Dockerfile}
+    container_name: kit-text
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      KIT_MODELCTL: http://127.0.0.1:${KIT_PORT:-8095}
+      TEXT_PORT: ${TEXT_PORT:-8200}
+    volumes:
+      - ./config:/kit/config:ro      # hardware.json: which model the page selects first
