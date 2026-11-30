@@ -1,0 +1,32 @@
+{
+ "flux2": {
+  "cold_s": 18.3,
+  "warm_s": 10.9,
+  "gpu_peak_mib": 12008,
+  "server_rss_peak_mib": 18240
+ },
+ "zimage": {
+  "cold_s": 30.2,
+  "warm_s": 22.7,
+  "gpu_peak_mib": 13574,
+  "server_rss_peak_mib": 25141
+ },
+ "qwen-image-2.1-turbo": {
+  "cold_s": 37.2,
+  "warm_s": 40.5,
+  "gpu_peak_mib": 10922,
+  "server_rss_peak_mib": 53233
+ },
+ "flux2-9b": {
+  "cold_s": 26.2,
+  "warm_s": 13.2,
+  "gpu_peak_mib": 15762,
+  "server_rss_peak_mib": 37949
+ },
+ "moss-image": {
+  "cold_s": 86.8,
+  "warm_s": 77.7,
+  "gpu_peak_mib": 13630,
+  "server_rss_peak_mib": 36621
+ }
+}

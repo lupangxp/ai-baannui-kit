@@ -1,0 +1,8 @@
+[
+ {"id": "E1", "task": "เปลี่ยนสไตล์", "src": ["qwen-image-2.1-turbo/01_4.png"], "prompt": "Turn this photo into a soft watercolor painting with visible paper texture. Keep the same man, the wooden sign and the composition."},
+ {"id": "E2", "task": "เปลี่ยนฉาก คนเดิม", "src": ["qwen-image-2.1-turbo/01_2.png"], "prompt": "Keep the same man, his face and his clothes. Place him standing at a busy Thai floating market with wooden boats and vendors, realistic photo."},
+ {"id": "E3", "task": "แก้ข้อความบนป้าย", "src": ["qwen-image-2.1-turbo/01_4.png"], "prompt": "Change the text on the wooden sign to \"ข้าวใหม่ 2569\" in Thai script. Keep everything else exactly the same."},
+ {"id": "E4", "task": "ตัวละครเดิม ท่าใหม่", "src": ["qwen-image-2.1-turbo/08_2.png"], "prompt": "Keep the same robot gecko character and the same 3D claymation style. Show it cooking in a small kitchen, stirring a wok with steam rising."},
+ {"id": "E5", "task": "รวม 2 ภาพ", "src": ["qwen-image-2.1-turbo/01_2.png", "qwen-image-2.1-turbo/16_2.png"], "prompt": "The man from the first image holds the rice bag from the second image with both hands, standing in the same rice field, realistic photo."},
+ {"id": "E6", "task": "ลบของออก", "src": ["qwen-image-2.1-turbo/01_4.png"], "prompt": "Remove the wooden sign from the picture. Keep everything else exactly the same."}
+]

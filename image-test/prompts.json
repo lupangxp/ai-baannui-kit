@@ -1,0 +1,220 @@
+{
+ "variants": {
+  "1": {
+   "lang": "th",
+   "text": "none"
+  },
+  "2": {
+   "lang": "en",
+   "text": "none"
+  },
+  "3": {
+   "lang": "th",
+   "text": "th"
+  },
+  "4": {
+   "lang": "en",
+   "text": "th"
+  },
+  "5": {
+   "lang": "th",
+   "text": "en"
+  },
+  "6": {
+   "lang": "en",
+   "text": "en"
+  },
+  "7": {
+   "lang": "th",
+   "text": "both"
+  },
+  "8": {
+   "lang": "en",
+   "text": "both"
+  }
+ },
+ "text_templates": {
+  "th": {
+   "th": " มี{place_th}เขียนเป็นภาษาไทยว่า \"{t_th}\"",
+   "en": " มี{place_th}เขียนเป็นภาษาอังกฤษว่า \"{t_en}\"",
+   "both": " มี{place_th}เขียนสองภาษา บรรทัดบนเป็นภาษาไทยว่า \"{t_th}\" บรรทัดล่างเป็นภาษาอังกฤษว่า \"{t_en}\""
+  },
+  "en": {
+   "th": ", with {place_en} that reads \"{t_th}\" in Thai script",
+   "en": ", with {place_en} that reads \"{t_en}\"",
+   "both": ", with {place_en} showing bilingual text: the top line reads \"{t_th}\" in Thai script, the bottom line reads \"{t_en}\" in English"
+  }
+ },
+ "items": [
+  {
+   "id": 1,
+   "style": "ภาพถ่ายจริง",
+   "th": "ภาพถ่ายบุคคลสมจริง ชาวนาไทยสูงวัยยิ้มอยู่กลางนาข้าวสีทอง แสงแดดยามเย็น หน้าชัดหลังเบลอ เลนส์ 85 มม.",
+   "en": "A realistic portrait photo of an elderly Thai farmer smiling in a golden rice field, warm evening sunlight, sharp face with a blurred background, 85mm lens",
+   "place_th": "ป้ายไม้ปักอยู่ข้างคันนา",
+   "place_en": "a wooden sign standing beside the paddy",
+   "t_th": "นาข้าวบ้านนุ้ย",
+   "t_en": "Baan Nui Rice Field"
+  },
+  {
+   "id": 2,
+   "style": "สีน้ำ",
+   "th": "ภาพวาดสีน้ำ แมวโคราชสีเทาเงินตาสีเขียว นั่งบนเบาะผ้าไทย สีอ่อนละมุน เห็นลายกระดาษ",
+   "en": "A watercolor painting of a silver-grey Korat cat with green eyes sitting on a Thai fabric cushion, soft pastel colors, visible paper texture",
+   "place_th": "ตัวอักษรเขียนพู่กันที่มุมล่างของภาพ",
+   "place_en": "brush lettering in the bottom corner",
+   "t_th": "แมวมงคล",
+   "t_en": "Lucky Cat"
+  },
+  {
+   "id": 3,
+   "style": "ภาพสินค้าสตูดิโอ",
+   "th": "ภาพถ่ายสินค้าในสตูดิโอ แก้วกาแฟเย็นมีหยดน้ำเกาะ วางบนโต๊ะไม้ ฉากหลังสีครีม แสงนุ่ม",
+   "en": "A studio product photo of a glass of Thai iced coffee with water droplets on a wooden table, cream background, soft lighting",
+   "place_th": "ป้ายราคาตั้งโต๊ะข้างแก้ว",
+   "place_en": "a small table price card next to the glass",
+   "t_th": "กาแฟเย็น 45 บาท",
+   "t_en": "Iced Coffee 45 THB"
+  },
+  {
+   "id": 4,
+   "style": "วิวธรรมชาติ",
+   "th": "ภาพวิวสมจริง ยอดดอยมีทะเลหมอกยามเช้า แสงอาทิตย์สีทองส่องผ่านหมอก ต้นสนบนสันเขา",
+   "en": "A realistic landscape photo of a mountain peak above a sea of morning mist, golden sunrise light through the fog, pine trees on the ridge",
+   "place_th": "ป้ายจุดชมวิวไม้ด้านหน้า",
+   "place_en": "a wooden viewpoint sign in the foreground",
+   "t_th": "ดอยอินทนนท์",
+   "t_en": "Doi Inthanon"
+  },
+  {
+   "id": 5,
+   "style": "เหนือจริง",
+   "th": "ภาพเหนือจริง วาฬสีน้ำเงินตัวใหญ่ลอยอยู่บนฟ้าเหนือตึกสูงของกรุงเทพตอนพลบค่ำ เมฆสีชมพู บรรยากาศเหมือนฝัน",
+   "en": "A surreal image of a giant blue whale floating in the sky above Bangkok skyscrapers at dusk, pink clouds, dreamlike mood",
+   "place_th": "ตัวอักษรใหญ่ลอยอยู่บนฟ้า",
+   "place_en": "large letters floating in the sky",
+   "t_th": "ฝันกลางกรุง",
+   "t_en": "Dream in the City"
+  },
+  {
+   "id": 6,
+   "style": "การ์ตูนอนิเมะ",
+   "th": "ภาพการ์ตูนอนิเมะ นักเรียนไทยชุดนักเรียนกระโดดดีใจหน้าโรงเรียน ท้องฟ้าสดใส สีสด เส้นคม",
+   "en": "An anime illustration of a Thai student in school uniform jumping with joy in front of the school, bright sky, vivid colors, clean line art",
+   "place_th": "ป้ายผ้าที่นักเรียนถือ",
+   "place_en": "a banner the student is holding",
+   "t_th": "สอบเสร็จแล้ว!",
+   "t_en": "Exams Are Over!"
+  },
+  {
+   "id": 7,
+   "style": "นีออน ไซเบอร์พังก์",
+   "th": "ภาพถนนเยาวราชตอนกลางคืนแบบไซเบอร์พังก์ ป้ายไฟนีออนสีชมพูและฟ้า ถนนเปียกสะท้อนแสง ร้านอาหารริมทาง",
+   "en": "A cyberpunk night scene of Yaowarat Road, pink and cyan neon signs, wet street reflecting the lights, street food stalls",
+   "place_th": "ป้ายไฟนีออนหน้าร้าน",
+   "place_en": "a neon shop sign",
+   "t_th": "ข้าวต้มปลา",
+   "t_en": "Fish Rice Soup"
+  },
+  {
+   "id": 8,
+   "style": "3D ปั้นดิน",
+   "th": "ภาพ 3D แบบตุ๊กตาปั้นดิน ตุ๊กแกหุ่นยนต์สีเขียวน่ารักนั่งบนโต๊ะคอมพิวเตอร์ แสงสตูดิโอนุ่ม",
+   "en": "A 3D claymation-style render of a cute green robot gecko sitting on a computer desk, soft studio lighting",
+   "place_th": "ป้ายเล็กตั้งบนโต๊ะ",
+   "place_en": "a small desk sign",
+   "t_th": "AI บ้านนุ้ย",
+   "t_en": "AI Baan Nui"
+  },
+  {
+   "id": 9,
+   "style": "แสงสีเสียง",
+   "th": "ภาพคอนเสิร์ต นักร้องหญิงสมมติร้องเพลงบนเวที ไฟสปอตไลต์สีม่วงและทอง ควันบนเวที ผู้ชมชูมือ",
+   "en": "A concert photo of a fictional female singer performing on stage, purple and gold spotlights, stage smoke, crowd raising hands",
+   "place_th": "จอใหญ่ด้านหลังเวที",
+   "place_en": "the big screen behind the stage",
+   "t_th": "คอนเสิร์ตคืนนี้",
+   "t_en": "Live Tonight"
+  },
+  {
+   "id": 10,
+   "style": "จิตรกรรมฝาผนังไทย",
+   "th": "ภาพจิตรกรรมฝาผนังไทยแบบโบราณ ชาวบ้านพายเรือขายของในคลอง บ้านเรือนไทย สีฝุ่นโทนแดงทอง",
+   "en": "A traditional Thai temple mural painting of villagers paddling boats and selling goods on a canal, Thai houses, red and gold tempera tones",
+   "place_th": "แถบจารึกในภาพ",
+   "place_en": "an inscription band in the painting",
+   "t_th": "ตลาดน้ำ",
+   "t_en": "Floating Market"
+  },
+  {
+   "id": 11,
+   "style": "เส้นร่างสถาปนิก",
+   "th": "ภาพสเก็ตช์ลายเส้นสถาปนิก บ้านไทยร่วมสมัยยกใต้ถุนริมน้ำ เส้นปากกาดำบนกระดาษขาว มีเส้นบอกขนาด",
+   "en": "An architect's line sketch of a contemporary Thai stilt house by the river, black pen lines on white paper, with dimension lines",
+   "place_th": "ชื่อแบบเขียนมือที่มุมกระดาษ",
+   "place_en": "a handwritten drawing title in the corner",
+   "t_th": "บ้านริมน้ำ",
+   "t_en": "River House"
+  },
+  {
+   "id": 12,
+   "style": "ภาพข่าว",
+   "th": "ภาพข่าว ฝนตกหนักรถติดยาวบนถนนในกรุงเทพตอนเย็น คนกางร่มเดินบนทางเท้า สไตล์ภาพถ่ายข่าว",
+   "en": "A news photo of heavy rain and a long traffic jam on a Bangkok road in the evening, people with umbrellas on the sidewalk, photojournalism style",
+   "place_th": "แถบข่าวด้านล่างของภาพ",
+   "place_en": "a news banner at the bottom of the image",
+   "t_th": "ข่าวด่วน",
+   "t_en": "Breaking News"
+  },
+  {
+   "id": 13,
+   "style": "โปสเตอร์ภาพยนตร์",
+   "th": "โปสเตอร์ภาพยนตร์ระทึกขวัญ ชายหญิงยืนหันหลังชนกันกลางถนนมืด แสงไฟรถสาดจากด้านหลัง โทนสีส้มฟ้า",
+   "en": "A thriller movie poster, a man and a woman standing back to back on a dark street, car headlights from behind, orange and teal color grade",
+   "place_th": "ชื่อเรื่องตัวใหญ่",
+   "place_en": "a large movie title",
+   "t_th": "คืนสุดท้าย",
+   "t_en": "The Last Night"
+  },
+  {
+   "id": 14,
+   "style": "สื่อการสอน",
+   "th": "ภาพอินโฟกราฟิกสื่อการสอนเด็ก วัฏจักรของน้ำ มีทะเล เมฆ ฝน ภูเขา ลูกศรวนเป็นวง สีสดใส แบบภาพเวกเตอร์",
+   "en": "An educational infographic for children showing the water cycle, with sea, clouds, rain and mountains, circular arrows, bright flat vector style",
+   "place_th": "หัวเรื่องด้านบน",
+   "place_en": "a heading at the top",
+   "t_th": "วัฏจักรของน้ำ",
+   "t_en": "The Water Cycle"
+  },
+  {
+   "id": 15,
+   "style": "หน้าแอปแบบ Figma",
+   "th": "ภาพออกแบบหน้าแอปมือถือแบบ Figma แอปสุขภาพ มีการ์ดสรุปการนอนและก้าวเดิน สีพาสเทล มุมโค้ง ดูสะอาดตา",
+   "en": "A Figma-style mobile app UI design for a health app, with cards summarizing sleep and steps, pastel colors, rounded corners, clean layout",
+   "place_th": "หัวข้อทักทายบนหน้าจอ",
+   "place_en": "a greeting header on the screen",
+   "t_th": "สวัสดีตอนเช้า",
+   "t_en": "Good Morning"
+  },
+  {
+   "id": 16,
+   "style": "ม็อคอัพบรรจุภัณฑ์",
+   "th": "ภาพม็อคอัพบรรจุภัณฑ์ ถุงข้าวสารลายไทยสีเขียวทอง วางบนโต๊ะไม้ มีรวงข้าวประกอบ แสงสตูดิโอ",
+   "en": "A packaging mockup of a rice bag with a green and gold Thai pattern on a wooden table, with rice stalks, studio lighting",
+   "place_th": "ชื่อสินค้าบนถุง",
+   "place_en": "the product name on the bag",
+   "t_th": "ข้าวหอมมะลิ",
+   "t_en": "Jasmine Rice"
+  },
+  {
+   "id": 17,
+   "style": "หน้าแอดมิน dashboard",
+   "th": "ภาพหน้าจอระบบแอดมินแบบเว็บ แดชบอร์ดร้านค้า มีกราฟเส้น กราฟแท่ง ตารางคำสั่งซื้อ เมนูด้านซ้าย ธีมสว่าง",
+   "en": "A web admin dashboard screenshot for an online shop, with a line chart, a bar chart, an orders table and a left sidebar menu, light theme",
+   "place_th": "หัวข้อการ์ดใหญ่ด้านบน",
+   "place_en": "the title of the main card at the top",
+   "t_th": "ยอดขายวันนี้",
+   "t_en": "Today's Sales"
+  }
+ ]
+}

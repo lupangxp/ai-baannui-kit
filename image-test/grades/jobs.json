@@ -1,0 +1,385 @@
+{
+ "note": "งานแทนอาชีพ (IMG-C02) · รูปต้นทางเป็นรูปส่วนตัวของผู้จัดทำ ไม่เผยแพร่ · ตรวจโดย Claude และเจ้าของรูป",
+ "edit": [
+  {
+   "id": "J1",
+   "job": "ช่างภาพรับปริญญา",
+   "task": "รูปรับปริญญาจากเซลฟี่",
+   "prompt": "Turn this photo into a professional Thai university graduation portrait: the same man with the same face and glasses, wearing a black graduation gown with a gold-trimmed sash, plain studio backdrop, soft studio lighting, smiling, upper body.",
+   "grades": {
+    "qwen": [
+     true,
+     "หน้าเดิม (ผู้ผลิตยืนยัน) ชุดครุยถูก"
+    ],
+    "flux2": [
+     null,
+     "ชุดครุยสวยกว่า แต่หน้าดูเปลี่ยน รอผู้ผลิตยืนยัน"
+    ],
+    "flux2-9b": [
+     null,
+     "ชุดครุยสวย หน้าดูเปลี่ยน รอผู้ผลิตยืนยัน"
+    ]
+   }
+  },
+  {
+   "id": "J2",
+   "job": "ช่างรีทัช",
+   "task": "รีทัชหน้าแบบธรรมชาติ",
+   "prompt": "Professional natural portrait retouch: even out the skin tone, reduce shine, soften the shadows under the eyes, keep the real skin texture. Keep the same face, glasses, hair, shirt and background. Do not change the person.",
+   "grades": {
+    "qwen": [
+     false,
+     "แทบไม่เปลี่ยน (ผู้ผลิตยืนยัน)"
+    ],
+    "flux2": [
+     false,
+     "แทบไม่เปลี่ยน"
+    ],
+    "flux2-9b": [
+     false,
+     "แทบไม่เปลี่ยน"
+    ]
+   }
+  },
+  {
+   "id": "J3",
+   "job": "ช่างรีทัช",
+   "task": "ลบคนด้านหลัง",
+   "prompt": "Remove all the people in the background. Keep the man and the girl in front exactly the same and fill the background naturally.",
+   "grades": {
+    "qwen": [
+     true,
+     "ลบคนหลังหมด หน้าลูกสาวเดิม (ผู้ผลิตยืนยัน)"
+    ],
+    "flux2": [
+     true,
+     "ลบหมด"
+    ],
+    "flux2-9b": [
+     true,
+     "ลบหมด"
+    ]
+   }
+  },
+  {
+   "id": "J4",
+   "job": "ช่างรีทัช",
+   "task": "แก้รูปกลางคืนมืดและแตก",
+   "prompt": "Brighten this dark night photo and remove the noise. Keep the same people, faces, string lights and trees, natural colors, sharp details.",
+   "grades": {
+    "qwen": [
+     false,
+     "สว่างขึ้นนิดเดียว"
+    ],
+    "flux2": [
+     true,
+     "สว่างขึ้นชัด"
+    ],
+    "flux2-9b": [
+     true,
+     "สว่างขึ้นชัด"
+    ]
+   }
+  },
+  {
+   "id": "J5",
+   "job": "ออกแบบโปสเตอร์",
+   "task": "โปสเตอร์สัมมนาภาษาไทย",
+   "prompt": "Make a seminar poster from this photo. Keep the same speaker. Add a big Thai headline that reads \"AI ในบ้าน ใช้งานจริง\" and a smaller Thai line that reads \"สัมมนาฟรี 15 ธ.ค. 2569\". Clean modern layout.",
+   "grades": {
+    "qwen": [
+     true,
+     "หัวข้อไทยถูกทั้ง 2 seed (seed 21 มีป้ายเล็กมั่ว)"
+    ],
+    "flux2": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ],
+    "flux2-9b": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ]
+   }
+  },
+  {
+   "id": "J6",
+   "job": "งานโฆษณา",
+   "task": "โฆษณาโรงแรมภาษาไทย",
+   "prompt": "Make a hotel advertisement from this photo. Keep the same family at the pool. Add a Thai headline that reads \"พักผ่อนกับครอบครัว\" and a price tag that reads \"เริ่ม 2,990 บาท\". Luxury travel ad style.",
+   "grades": {
+    "qwen": [
+     true,
+     "พักผ่อนกับครอบครัว + เริ่ม 2,990 บาท ถูก (ตัวเล็กมั่ว)"
+    ],
+    "flux2": [
+     false,
+     "ตัวอักษรไทยผิด ราคาผิด"
+    ],
+    "flux2-9b": [
+     false,
+     "ตัวอักษรไทยผิด ราคาผิด"
+    ]
+   }
+  },
+  {
+   "id": "J7",
+   "job": "ซ่อมรูปเก่า",
+   "task": "ลบคราบบนหน้า",
+   "prompt": "Restore this old damaged photo: remove the stain on the face and the scratches, fix the faded colors. Keep the same baby, same face and pose. Make it look like a sharp new photo.",
+   "grades": {
+    "qwen": [
+     true,
+     "ลบคราบ สียังซีด"
+    ],
+    "flux2": [
+     true,
+     "ลบคราบ สีใหม่สด"
+    ],
+    "flux2-9b": [
+     true,
+     "ลบคราบ สีใหม่สด"
+    ]
+   }
+  },
+  {
+   "id": "J8",
+   "job": "ซ่อมรูปเก่า",
+   "task": "รูปซีดมาก",
+   "prompt": "Restore this very faded old photo: recover the colors and contrast, remove spots. Keep the same scene, people and faces. Make it look like a sharp new photo.",
+   "grades": {
+    "qwen": [
+     false,
+     "แทบไม่เปลี่ยน ยังซีด"
+    ],
+    "flux2": [
+     true,
+     "กู้สีได้ แต่เติมรายละเอียดใหม่เอง"
+    ],
+    "flux2-9b": [
+     true,
+     "กู้สีได้ แต่เติมรายละเอียดใหม่เอง"
+    ]
+   }
+  },
+  {
+   "id": "J9",
+   "job": "ซ่อมรูปเก่า",
+   "task": "ขาวดำเป็นรูปสี",
+   "prompt": "Restore and colorize this old black and white photo: remove the scratches and spots, natural colors. Keep the same two women, same faces and pose.",
+   "grades": {
+    "qwen": [
+     true,
+     "ลงสีได้ โทนอ่อน"
+    ],
+    "flux2": [
+     true,
+     "ลงสีสด"
+    ],
+    "flux2-9b": [
+     true,
+     "ลงสีสด"
+    ]
+   }
+  },
+  {
+   "id": "J10",
+   "job": "ซ่อมรูปเก่า",
+   "task": "ถ่ายจากอัลบั้ม มีแสงสะท้อน",
+   "prompt": "Restore this photo of an old print: remove the glare and reflections, fix the colors. Keep all the same people and faces. Make it a clean new photo.",
+   "grades": {
+    "qwen": [
+     false,
+     "ลบแสงสะท้อนได้น้อย"
+    ],
+    "flux2": [
+     true,
+     "ภาพใหม่ชัด แต่หน้าคนเปลี่ยนบางคน"
+    ],
+    "flux2-9b": [
+     true,
+     "ภาพใหม่ชัด แต่ฉากหลังเปลี่ยน"
+    ]
+   }
+  },
+  {
+   "id": "J11",
+   "job": "ซ่อมรูปเก่า",
+   "task": "สีแดงเพี้ยน",
+   "prompt": "Restore this old photo with a strong red color cast: correct the colors to natural, remove spots and scratches. Keep the same boy, same face and pose. Make it look like a sharp new photo.",
+   "grades": {
+    "qwen": [
+     true,
+     "แก้สีแดงได้"
+    ],
+    "flux2": [
+     true,
+     "แก้สีแดงได้"
+    ],
+    "flux2-9b": [
+     true,
+     "แก้สีแดงได้"
+    ]
+   }
+  },
+  {
+   "id": "J12",
+   "job": "โปสเตอร์อาหาร",
+   "task": "โปสเตอร์เมนู ก๋วยเตี๋ยวต้มยำ",
+   "prompt": "Make a restaurant menu poster from this food photo. Keep the same dish exactly as it is, make it look appetizing with clean lighting. Add a big Thai title that reads \"ก๋วยเตี๋ยวต้มยำ\" and a price tag that reads \"59 บาท\". Modern Thai restaurant poster style.",
+   "grades": {
+    "qwen": [
+     false,
+     "ได้ ก๋วยเตี๋ยวต้มย้ำ (วรรณยุกต์เกิน) ราคา 59 ถูก"
+    ],
+    "flux2": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ],
+    "flux2-9b": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ]
+   }
+  },
+  {
+   "id": "J13",
+   "job": "โปสเตอร์อาหาร",
+   "task": "โปสเตอร์เมนู ข้าวหน้าแซลมอน",
+   "prompt": "Make a restaurant menu poster from this food photo. Keep the same dish exactly as it is, make it look appetizing with clean lighting. Add a big Thai title that reads \"ข้าวหน้าแซลมอน\" and a price tag that reads \"259 บาท\". Modern Thai restaurant poster style.",
+   "grades": {
+    "qwen": [
+     false,
+     "ได้ ข้าวหน้าแชสมอน (ซ→ช ล→ส) ราคาถูก"
+    ],
+    "flux2": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ],
+    "flux2-9b": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ]
+   }
+  },
+  {
+   "id": "J14",
+   "job": "โปสเตอร์อาหาร",
+   "task": "โปสเตอร์เมนู แตงโมปั่น",
+   "prompt": "Make a restaurant menu poster from this food photo. Keep the same dish exactly as it is, make it look appetizing with clean lighting. Add a big Thai title that reads \"แตงโมปั่น\" and a price tag that reads \"45 บาท\". Modern Thai restaurant poster style.",
+   "grades": {
+    "qwen": [
+     false,
+     "ได้ แตงโมปั้น (ไม้เอก→ไม้โท) ราคาถูก"
+    ],
+    "flux2": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ],
+    "flux2-9b": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ]
+   }
+  },
+  {
+   "id": "J15",
+   "job": "โปสเตอร์อาหาร",
+   "task": "โปสเตอร์เมนู ทงคัตสึ เซต",
+   "prompt": "Make a restaurant menu poster from this food photo. Keep the same dish exactly as it is, make it look appetizing with clean lighting. Add a big Thai title that reads \"ทงคัตสึ เซต\" and a price tag that reads \"199 บาท\". Modern Thai restaurant poster style.",
+   "grades": {
+    "qwen": [
+     false,
+     "ได้ ทงคัตสี (สึ→สี) ราคาถูก"
+    ],
+    "flux2": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ],
+    "flux2-9b": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ]
+   }
+  },
+  {
+   "id": "J16",
+   "job": "โปสเตอร์อาหาร",
+   "task": "โปสเตอร์เมนู กุ้งทอดผักกรอบ",
+   "prompt": "Make a restaurant menu poster from this food photo. Keep the same dish exactly as it is, make it look appetizing with clean lighting. Add a big Thai title that reads \"กุ้งทอดผักกรอบ\" and a price tag that reads \"189 บาท\". Modern Thai restaurant poster style.",
+   "grades": {
+    "qwen": [
+     true,
+     "กุ้งทอดผักกรอบ 189 บาท ถูก"
+    ],
+    "flux2": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ],
+    "flux2-9b": [
+     false,
+     "ตัวอักษรไทยผิด"
+    ]
+   }
+  }
+ ],
+ "text": [
+  {
+   "id": "T1",
+   "job": "ออกแบบโปสเตอร์",
+   "task": "โปสเตอร์สัมมนา ไม่ใช้รูปต้นทาง",
+   "prompt": "A seminar poster: a Thai man in a dark suit speaking on stage with a microphone. A big Thai headline that reads \"AI ในบ้าน ใช้งานจริง\" and a smaller Thai line that reads \"สัมมนาฟรี 15 ธ.ค. 2569\". Clean modern layout.",
+   "grades": {
+    "qwen": [
+     true,
+     "หัวข้อและวันที่ถูกทั้ง 2 seed"
+    ],
+    "moss-image": [
+     null,
+     "seed 22 ถูก seed 21 ผิด (ใช่งาน)"
+    ],
+    "zimage": [
+     false,
+     "ไทยผิด"
+    ]
+   }
+  },
+  {
+   "id": "T2",
+   "job": "งานโฆษณา",
+   "task": "โฆษณาโรงแรม ไม่ใช้รูปต้นทาง",
+   "prompt": "A hotel advertisement: a Thai family of four smiling at the edge of a rooftop infinity pool at sunset. A Thai headline that reads \"พักผ่อนกับครอบครัว\" and a price tag that reads \"เริ่ม 2,990 บาท\". Luxury travel ad style.",
+   "grades": {
+    "qwen": [
+     true,
+     "หัวข้อและราคาถูกทั้ง 2 seed"
+    ],
+    "moss-image": [
+     false,
+     "ครอบครัวสะกดผิดทั้ง 2 seed"
+    ],
+    "zimage": [
+     false,
+     "ไทยผิด"
+    ]
+   }
+  }
+ ],
+ "seconds_median": {
+  "qwen": {
+   "edit": 47,
+   "text": 116
+  },
+  "flux2": {
+   "edit": 15
+  },
+  "flux2-9b": {
+   "edit": 22
+  },
+  "moss-image": {
+   "text": 102
+  },
+  "zimage": {
+   "text": 25
+  }
+ }
+}
