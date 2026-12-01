@@ -12,7 +12,8 @@ run "$KIT/.venv/bin/pip" install -q fastapi==0.115.12 uvicorn==0.34.2 httpx==0.2
 step "โหลด llama.cpp $(ver llama_tag)"
 run docker pull "$(ver image)"
 step "ตรวจเครื่องและโหลดโมเดล"
-run env KIT_MODELS="$KIT_MODELS" "$PY" -m kit.doctor --models "$KIT_MODELS"
+DOC_ARGS=(--models "$KIT_MODELS"); [ "$IMG" = 1 ] && DOC_ARGS+=(--image)
+run env KIT_MODELS="$KIT_MODELS" "$PY" -m kit.doctor "${DOC_ARGS[@]}"
 step "ตั้ง modelctl เป็นบริการ"
 UNIT="$HOME/.config/systemd/user/kit-modelctl.service"
 run mkdir -p "$(dirname "$UNIT")"
@@ -22,3 +23,8 @@ run systemctl --user daemon-reload
 run systemctl --user enable kit-modelctl.service
 step "สร้างหน้าแชต"
 run docker compose -f "$KIT/docker-compose.yml" build
+if [ "$IMG" = 1 ]; then
+  step "สร้างตัวทำรูป (ครั้งแรกโหลด PyTorch ราว 5GB ใช้เวลาหลายนาที)"
+  run docker build -f "$KIT/image/Dockerfile" -t kit-image-model:1 "$KIT"
+  run docker compose -f "$KIT/docker-compose.yml" --profile image build image
+fi

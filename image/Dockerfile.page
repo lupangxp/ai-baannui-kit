@@ -1,0 +1,6 @@
+FROM python:3.12-slim
+RUN pip install --no-cache-dir fastapi==0.115.12 uvicorn==0.34.2 httpx==0.28.1 python-multipart==0.0.20
+WORKDIR /kit
+COPY image /kit/image
+ENV KIT_MODELCTL=http://127.0.0.1:8095 IMAGE_PORT=8201 KIT_IMAGES=/kit/images
+CMD ["sh", "-c", "exec uvicorn image.server:app --host 127.0.0.1 --port ${IMAGE_PORT}"]

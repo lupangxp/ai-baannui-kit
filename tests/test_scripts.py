@@ -90,3 +90,7 @@ def test_mac_refuses_old_python(tmp_path):
     r = run("install.sh", tmp_path, "Darwin", arch="arm64", tools=["curl"],
             custom={"python3": 'case "$*" in *version_info*) exit 1;; esac; exit 0'})
     assert r.returncode != 0 and "brew install python" in r.stdout + r.stderr
+
+
+def test_start_shows_image_url_only_when_installed(tmp_path):
+    assert "ทำรูป:" not in run("start.sh", tmp_path, "Linux", tools=["docker"]).stdout

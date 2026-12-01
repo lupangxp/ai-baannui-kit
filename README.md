@@ -67,8 +67,26 @@ git clone https://github.com/lupangxp/ai-baannui-kit && cd ai-baannui-kit
 
 โค้ดใน repo นี้: [MIT](LICENSE)
 
+## ทำรูป (ตอนที่ 2 · Linux + NVIDIA 16GB เท่านั้น)
+
+```bash
+./install.sh --image      # โหลดเพิ่มราว 16GB + สร้างตัวทำรูป (ครั้งแรกใช้เวลาหลายนาที)
+./start.sh                # หน้าทำรูป: http://127.0.0.1:8201
+```
+หน้าเดียว: พิมพ์ prompt · แนบรูปอ้างอิง 1–4 รูป (1 รูป = แก้รูป, 2–4 รูป = รวมรูป เช่น ห้อง + คน + สัตว์ + ของ ใน prompt เดียว) · เลือก LoRA · รูปเก็บในโฟลเดอร์ `images/`
+
+| ของ | ไฟล์จาก | สัญญาอนุญาต |
+|---|---|---|
+| FLUX.2 Klein 4B | [black-forest-labs](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) (ทางการ) | Apache-2.0 |
+| LoRA ลบฉากหลัง | [fal](https://huggingface.co/fal/flux-2-klein-4B-background-remove-lora) | Apache-2.0 |
+| LoRA ต้นฉบับยุคกลาง | [stephenbtl](https://huggingface.co/stephenbtl/marginalia-drolleries-klein-4b-lora) | Apache-2.0 |
+| LoRA ตำนาน นามธรรม | [kasimakpinar](https://huggingface.co/kasimakpinar/mythograph-atelier-flux2-klein-lora) | Apache-2.0 |
+
+วัดบน RTX 5080 16GB: การ์ดใช้สูงสุด 14.2GB · รูป 1024×1024 ราว 4 วินาทีหลังโหลดโมเดล (รวมสี่รูปอ้างอิง 1344×768 ราว 14 วินาที) · **ยังไม่ได้ทดสอบ** การ์ด 8/12GB, Mac, Windows
+ข้อจำกัด: เขียนข้อความไทยในรูปไม่ได้ · เวลาแก้รูป โมเดลเปลี่ยนหน้าคนได้ · แชตกับทำรูปใช้การ์ดพร้อมกันไม่ได้ ตัวที่ไม่ได้ใช้จะถูกปิดให้เอง
+
 ## ตอนต่อไป
-รูป → วิดีโอ (ทีละตอน บนโครงเดียวกันนี้)
+วิดีโอ (ทีละตอน บนโครงเดียวกันนี้)
 
 ## ตรวจโมเดลก่อนใช้
 

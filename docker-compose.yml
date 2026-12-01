@@ -10,3 +10,14 @@ services:
       TEXT_PORT: ${TEXT_PORT:-8200}
     volumes:
       - ./config:/kit/config:ro      # hardware.json: which model the page selects first
+  image:
+    profiles: [image]                # only with ./install.sh --image
+    build: {context: ., dockerfile: image/Dockerfile.page}
+    container_name: kit-image
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      KIT_MODELCTL: http://127.0.0.1:${KIT_PORT:-8095}
+      IMAGE_PORT: ${IMAGE_PORT:-8201}
+    volumes:
+      - ${KIT_IMAGES:-./images}:/kit/images       # finished pictures stay on this machine

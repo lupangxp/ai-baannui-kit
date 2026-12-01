@@ -1,0 +1,12 @@
+# Versions used on the producer's working Linux machine; torch is installed separately.
+fastapi==0.142.2
+uvicorn==0.54.0
+python-multipart==0.0.32
+diffusers==0.40.0
+transformers==5.18.0
+accelerate==1.15.0
+peft==0.21.2
+safetensors==0.8.0
+Pillow==12.3.0
+sentencepiece
+protobuf

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "background-remove",
+  "title": "ลบฉากหลัง",
+  "trigger": "Remove the background from the image",
+  "edit": true,
+  "scale": 1.1,
+  "note": "ใช้ตอนแก้รูป ใส่รูป 1 รูป ผลเป็นพื้นเรียบ ไม่ใช่ไฟล์โปร่งใส ขอบผมหรือขนอาจไม่คม",
+  "license": "Apache-2.0",
+  "source": "https://huggingface.co/fal/flux-2-klein-4B-background-remove-lora"
+ },
+ {
+  "name": "marginalia-medieval",
+  "title": "ต้นฉบับยุคกลาง",
+  "trigger": "MRGN_DRLR.",
+  "edit": false,
+  "scale": 1.0,
+  "note": "ใช้ตอนสร้างรูปใหม่ ใส่คำนี้ไว้ต้น prompt · โทนหมึก ทองคำเปลว บนกระดาษเก่า",
+  "license": "Apache-2.0",
+  "source": "https://huggingface.co/stephenbtl/marginalia-drolleries-klein-4b-lora"
+ },
+ {
+  "name": "mythograph-abstract",
+  "title": "ตำนาน นามธรรม",
+  "trigger": "MYTHABS1",
+  "edit": false,
+  "scale": 1.0,
+  "note": "ใช้ตอนสร้างรูปใหม่ ใส่คำนี้ไว้ต้น prompt · บางครั้งมีลายเซ็นหลุด ให้เปลี่ยน seed",
+  "license": "Apache-2.0",
+  "source": "https://huggingface.co/kasimakpinar/mythograph-atelier-flux2-klein-lora"
+ }
+]

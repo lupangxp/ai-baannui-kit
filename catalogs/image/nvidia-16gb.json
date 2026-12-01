@@ -1,0 +1,136 @@
+{
+ "mem_gb": 16,
+ "platform": "linux-nvidia",
+ "models": {
+  "flux2-klein-4b": {
+   "title": "FLUX.2 Klein 4B (รูป)",
+   "description": "Black Forest Labs FLUX.2 Klein 4B ทำรูป แก้รูป และรวมรูปอ้างอิงได้ 1–4 รูป พร้อม LoRA 3 ตัว (เขียนข้อความไทยในรูปไม่ได้)",
+   "license": "Apache-2.0",
+   "source_url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+   "api": "image",
+   "port": 8093,
+   "argv": [
+    "{image}"
+   ],
+   "health_url": "http://127.0.0.1:8093/health",
+   "requires": [
+    "{models}/flux2-klein-4b/model_index.json",
+    "{models}/flux2-klein-4b/scheduler/scheduler_config.json",
+    "{models}/flux2-klein-4b/text_encoder/config.json",
+    "{models}/flux2-klein-4b/text_encoder/generation_config.json",
+    "{models}/flux2-klein-4b/text_encoder/model-00001-of-00002.safetensors",
+    "{models}/flux2-klein-4b/text_encoder/model-00002-of-00002.safetensors",
+    "{models}/flux2-klein-4b/text_encoder/model.safetensors.index.json",
+    "{models}/flux2-klein-4b/tokenizer/added_tokens.json",
+    "{models}/flux2-klein-4b/tokenizer/chat_template.jinja",
+    "{models}/flux2-klein-4b/tokenizer/merges.txt",
+    "{models}/flux2-klein-4b/tokenizer/special_tokens_map.json",
+    "{models}/flux2-klein-4b/tokenizer/tokenizer.json",
+    "{models}/flux2-klein-4b/tokenizer/tokenizer_config.json",
+    "{models}/flux2-klein-4b/tokenizer/vocab.json",
+    "{models}/flux2-klein-4b/transformer/config.json",
+    "{models}/flux2-klein-4b/transformer/diffusion_pytorch_model.safetensors",
+    "{models}/flux2-klein-4b/vae/config.json",
+    "{models}/flux2-klein-4b/vae/diffusion_pytorch_model.safetensors",
+    "{models}/flux2-loras/background-remove.safetensors",
+    "{models}/flux2-loras/marginalia-medieval.safetensors",
+    "{models}/flux2-loras/mythograph-abstract.safetensors"
+   ],
+   "files": [
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/model_index.json",
+     "path": "{models}/flux2-klein-4b/model_index.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/scheduler/scheduler_config.json",
+     "path": "{models}/flux2-klein-4b/scheduler/scheduler_config.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/text_encoder/config.json",
+     "path": "{models}/flux2-klein-4b/text_encoder/config.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/text_encoder/generation_config.json",
+     "path": "{models}/flux2-klein-4b/text_encoder/generation_config.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/text_encoder/model-00001-of-00002.safetensors",
+     "path": "{models}/flux2-klein-4b/text_encoder/model-00001-of-00002.safetensors"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/text_encoder/model-00002-of-00002.safetensors",
+     "path": "{models}/flux2-klein-4b/text_encoder/model-00002-of-00002.safetensors"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/text_encoder/model.safetensors.index.json",
+     "path": "{models}/flux2-klein-4b/text_encoder/model.safetensors.index.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/tokenizer/added_tokens.json",
+     "path": "{models}/flux2-klein-4b/tokenizer/added_tokens.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/tokenizer/chat_template.jinja",
+     "path": "{models}/flux2-klein-4b/tokenizer/chat_template.jinja"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/tokenizer/merges.txt",
+     "path": "{models}/flux2-klein-4b/tokenizer/merges.txt"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/tokenizer/special_tokens_map.json",
+     "path": "{models}/flux2-klein-4b/tokenizer/special_tokens_map.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/tokenizer/tokenizer.json",
+     "path": "{models}/flux2-klein-4b/tokenizer/tokenizer.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/tokenizer/tokenizer_config.json",
+     "path": "{models}/flux2-klein-4b/tokenizer/tokenizer_config.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/tokenizer/vocab.json",
+     "path": "{models}/flux2-klein-4b/tokenizer/vocab.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/transformer/config.json",
+     "path": "{models}/flux2-klein-4b/transformer/config.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/transformer/diffusion_pytorch_model.safetensors",
+     "path": "{models}/flux2-klein-4b/transformer/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/vae/config.json",
+     "path": "{models}/flux2-klein-4b/vae/config.json"
+    },
+    {
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B/resolve/main/vae/diffusion_pytorch_model.safetensors",
+     "path": "{models}/flux2-klein-4b/vae/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "url": "https://huggingface.co/fal/flux-2-klein-4B-background-remove-lora/resolve/main/flux-background-remove-lora.safetensors",
+     "path": "{models}/flux2-loras/background-remove.safetensors"
+    },
+    {
+     "url": "https://huggingface.co/stephenbtl/marginalia-drolleries-klein-4b-lora/resolve/main/marginalia_drolleries_klein_4b_v1_000001000.safetensors",
+     "path": "{models}/flux2-loras/marginalia-medieval.safetensors"
+    },
+    {
+     "url": "https://huggingface.co/kasimakpinar/mythograph-atelier-flux2-klein-lora/resolve/main/mythograph_flux2_klein_lora_final_1800.safetensors",
+     "path": "{models}/flux2-loras/mythograph-abstract.safetensors"
+    }
+   ],
+   "start_timeout": 600,
+   "vram_gb": 14.0,
+   "measured": {
+    "machine": "RTX 5080 16GB",
+    "vram_gb": 14.2,
+    "s_per_image": 4.3,
+    "note": "1024x1024 text-to-image after load; 4 reference images 1344x768 13.5 s",
+    "date": "2026-12-02"
+   }
+  }
+ }
+}

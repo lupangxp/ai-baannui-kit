@@ -100,6 +100,7 @@ def hf_sizes(url: str) -> int:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="ตรวจเครื่อง เลือกโมเดล แล้วโหลด")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--image", action="store_true", help="โหลดตัวทำรูป FLUX.2 Klein 4B เพิ่ม (ราว 16GB, Linux + การ์ด 16GB)")
     ap.add_argument("--catalog")
     ap.add_argument("--models", default=str(Path("~/ai-baannui/models").expanduser()))
     ap.add_argument("--config", default=str(KIT / "config"), help="where catalog.json and hardware.json are written")
@@ -128,6 +129,12 @@ def _run(a, cats) -> int:
     if warn:
         print("⚠", warn)
     models, budget, cat = Path(a.models), budget_gb(hw), cats[name]
+    if a.image:
+        img = json.loads((KIT / "catalogs" / "image" / f"{name}.json").read_text()) if (KIT / "catalogs" / "image" / f"{name}.json").is_file() else None
+        if not img:
+            print("✗ ตัวทำรูปยังรองรับเฉพาะ Linux + การ์ดจอ NVIDIA 16GB (วัดบน RTX 5080 ใช้การ์ดราว 14GB ขณะทำรูป) เครื่องนี้ยังไม่ได้วัด")
+            return 1
+        cat = dict(cat, models={**cat["models"], **img["models"]})
     sizes_of = {k: [hf_sizes(f["url"]) for f in e["files"]] for k, e in cat["models"].items()}
     need = sum(s for k, e in cat["models"].items() for f, s in zip(e["files"], sizes_of[k])
                if not Path(f["path"].replace("{models}", str(models))).is_file())
@@ -139,7 +146,7 @@ def _run(a, cats) -> int:
     chosen = {}
     for key, e in cat["models"].items():
         sizes = sizes_of[key]
-        weights = sum(sizes) / 2**30
+        weights = e["vram_gb"] if e.get("vram_gb") else sum(sizes) / 2**30
         if weights + OVERHEAD_GB > budget:
             print(f"  ข้าม {e['title']}: ไฟล์ {weights:.1f}GB ใหญ่เกินหน่วยความจำ {budget:.1f}GB")
             continue
@@ -152,6 +159,10 @@ def _run(a, cats) -> int:
             done = dest.is_file() and dest.stat().st_size == size
             print(f"  {'มีแล้ว' if done else 'โหลด'} {dest.name} ({size / 2**30:.1f}GB)")
             dl.download(f["url"], dest, size=size)
+        if e.get("api") == "image":
+            print(f"  ✓ {e['title']}")
+            chosen[key] = e
+            continue
         main_file = Path(e["files"][0]["path"].replace("{models}", str(models)))
         ctx = fit_context(kvcalc.read_shape(str(main_file)), weights, budget)
         if ctx is None:
