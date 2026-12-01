@@ -261,13 +261,17 @@ MARK = {"ok": "ผ่าน  ", "warn": "ดูก่อน", "danger": "อั�
 
 
 def report(results: list) -> tuple[str, int]:
-    lines, worst = [], 0
+    lines, worst, count = [], 0, [0, 0, 0]
     for name, findings in results:
         lines.append(f"\n{_clean(name, 200)}")
+        if str(name).lower().endswith(".gguf"):
+            count[max((("ok", "warn", "danger").index(f.level) for f in findings), default=0)] += 1
         for f in findings:
             worst = max(worst, ("ok", "warn", "danger").index(f.level))
             lines.append(f"  [{MARK[f.level]}] {f.check:<11} {f.detail}")
     verdict = ["ไม่พบกลโกงที่รู้จัก (ไม่ได้แปลว่าปลอดภัยร้อยเปอร์เซ็นต์)", "มีจุดที่ต้องดูเองก่อนใช้", "อย่าใช้ไฟล์นี้ จนกว่าจะรู้ว่าคืออะไร"][worst]
+    if sum(count) > 1:
+        lines.append(f"\nตรวจ {sum(count)} ไฟล์: ผ่าน {count[0]} · ดูก่อน {count[1]} · อันตราย {count[2]}")
     lines.append(f"\nสรุป: {verdict}")
     return "\n".join(lines), worst
 

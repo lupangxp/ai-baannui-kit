@@ -104,6 +104,11 @@ class ModelCheck(unittest.TestCase):
         self.assertEqual(r["pickle"], "warn")
         self.assertEqual(r["remote_code"], "warn")
 
+    def test_report_counts_files(self):
+        a, b = gguf(self.d / "a.gguf"), gguf(self.d / "b.gguf", tail=b"x" * 100)
+        text, _ = M.report([("a.gguf", M.check_gguf(a)), ("b.gguf", M.check_gguf(b)), ("owner/repo", [M.check_repo_name("owner/repo")])])
+        self.assertIn("ตรวจ 2 ไฟล์: ผ่าน 1 · ดูก่อน 0 · อันตราย 1", text)
+
     def test_report_exit_code_and_no_control_characters(self):
         p = gguf(self.d / "a.gguf", template=ODD_TPL + "\x1b[2J\x07")
         text, code = M.report([(p.name, M.check_gguf(p))])
